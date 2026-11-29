@@ -487,3 +487,15 @@ body { background: radial-gradient(ellipse at 82% 18%, rgba(128, 18, 42, .22), t
 .osu-cursor-ring.is-active { background: rgba(255, 59, 86, .18); }
 .osu-trail { border-color: var(--lime); }
 :focus-visible { outline-color: var(--lime); }
+
+.ticker-track { width: 100%; max-width: 100%; justify-content: center; animation: none; }
+.ticker-group[aria-hidden="true"] { display: none; }
+.ticker-group { justify-content: center; padding-right: 0; animation: ticker-fade-in 800ms ease-out both; }
+@keyframes ticker-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 560px) {
+  .ticker { height: auto; min-height: 66px; padding-block: 12px; }
+  .ticker-track { height: auto; }
+  .ticker-group { flex-wrap: wrap; gap: 6px 0; padding-inline: 6px; white-space: normal; }
+  .ticker span { margin-inline: 8px; font-size: 9px; }
+}
+@media (prefers-reduced-motion: reduce) { .ticker-group { animation: none; } }
