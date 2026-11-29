@@ -450,3 +450,40 @@ body {
   .card-glow { animation: none; }
   .game-card,.button,.nav-cta,.contact-link { transition: none; }
 }
+
+:root { --ink:#f4eef0; --paper:#09090d; --lime:#ff3b56; --pink:#ff7184; --blue:#9a1d32; --line:rgba(244,220,224,.14); --muted:#a29ba2; --panel:#120d11; }
+body { background: radial-gradient(ellipse at 82% 18%, rgba(128, 18, 42, .22), transparent 34%), radial-gradient(ellipse at 10% 66%, rgba(76, 19, 34, .18), transparent 38%), var(--paper); }
+.nav { background: rgba(15, 9, 14, .9); }
+.brand-mark { border-color: rgba(255, 59, 86, .65); box-shadow: 0 0 22px rgba(255, 59, 86, .12); }
+.nav nav a::after { background: var(--lime); }
+.nav-cta:hover { color: #19070b; border-color: var(--lime); background: var(--lime); }
+.hello-note { border-color: rgba(255, 59, 86, .3); background: rgba(255, 59, 86, .08); color: #ffe0e5; }
+.hero h1 span { color: var(--lime); }
+.button-primary { color: #1b070c; border-color: var(--lime); background: var(--lime); box-shadow: 0 10px 30px rgba(255, 59, 86, .2); }
+.button-primary:hover { box-shadow: 0 14px 38px rgba(255, 59, 86, .3); }
+.hero-card { border-color: rgba(255, 195, 205, .16); background: linear-gradient(145deg, rgba(34, 19, 26, .97), rgba(13, 9, 13, .97)); }
+.card-glow { background: radial-gradient(circle, rgba(255, 48, 77, .38), rgba(255, 48, 77, 0) 69%); }
+.player-avatar { border-color: rgba(255, 115, 135, .28); }
+.player-avatar span { background: var(--lime); color: #1b070c; }
+.rank-mark { border-color: rgba(255, 83, 106, .28); background: rgba(49, 21, 29, .72); }
+.progress { background: #3a252c; }
+.progress i { background: linear-gradient(90deg, #ed2947, #ff8191); }
+.ticker { border-block-color: rgba(255, 82, 105, .24); background: linear-gradient(90deg, rgba(25, 9, 14, .96), rgba(91, 13, 31, .9), rgba(25, 9, 14, .96)); color: #ffe2e6; }
+.ticker span { color: #f0ccd1; }
+.ticker i { color: var(--lime); }
+.kicker { color: var(--lime); }
+.game-card::before { background: linear-gradient(90deg, transparent, rgba(255, 76, 101, .58), transparent); }
+.game-card:hover { border-color: rgba(255, 59, 86, .42); box-shadow: 0 22px 54px rgba(0, 0, 0, .28), 0 0 30px rgba(255, 59, 86, .07); }
+.osu-card { background: radial-gradient(ellipse at 100% 0%, rgba(137, 18, 42, .36), transparent 43%), linear-gradient(145deg, #24121a, #0e090d 72%); border-color: rgba(255, 59, 86, .26); }
+.valorant-card { background: radial-gradient(ellipse at 100% 0%, rgba(91, 25, 43, .28), transparent 43%), linear-gradient(145deg, #1b1118, #0b090d 72%); border-color: rgba(255, 115, 135, .2); }
+.game-icon { border-color: rgba(255, 190, 201, .17); background: rgba(127, 51, 67, .1); }
+.stats-panel { background: radial-gradient(ellipse at 14% 0%, rgba(126, 23, 45, .24), transparent 48%), linear-gradient(145deg, #1b1118, #0b090d 75%); }
+.stats-title h2 em { color: var(--lime); }
+.contact-link { border-color: var(--lime); background: var(--lime); color: #19070b; box-shadow: 0 12px 32px rgba(255, 59, 86, .2); }
+.contact-link:hover { box-shadow: 0 16px 40px rgba(255, 59, 86, .3); }
+.scroll-progress { background: var(--lime); box-shadow: 0 0 16px rgba(255, 59, 86, .55); }
+.osu-cursor { box-shadow: 0 0 12px rgba(255, 59, 86, .8); }
+.osu-cursor-ring { border-color: var(--lime); background: rgba(255, 59, 86, .08); box-shadow: 0 0 20px rgba(255, 59, 86, .22); }
+.osu-cursor-ring.is-active { background: rgba(255, 59, 86, .18); }
+.osu-trail { border-color: var(--lime); }
+:focus-visible { outline-color: var(--lime); }
